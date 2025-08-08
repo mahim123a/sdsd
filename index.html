@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIUC Course Tracker - Student Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="relative min-h-screen bg-cover bg-center bg-fixed flex items-center justify-center font-sans"
+style="background-image: url('./iiucm.jpg');">
+
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">
+                <img src="https://www.iiuc.ac.bd/downloads/realpath/images/iiuc-mosque.jpg" alt="IIUC Logo">
+                <p>IIUC Course Tracker</p>
+                <small>International Islamic University Chittagong</small>
+            </div>
+            <h2>Student Login</h2>
+            <p>Sign in with your IIUC credentials to access your courses</p>
+            <form id="loginForm">
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="email" placeholder="IIUC Email Address" value="student@iiuc.ac.bd" required>
+                </div>
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="password" placeholder="Enter your password" value="password" required>
+                </div>
+                <div class="remember-me">
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+                <button type="submit">Sign in to Dashboard</button>
+            </form>
+            <div class="support">
+                Need help? Contact IT Support at <a href="mailto:it@iiuc.ac.bd">it@iiuc.ac.bd</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

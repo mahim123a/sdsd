@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IIUC Course Tracker - Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <!-- <header class="dashboard-header">
+            <h1>IIUC Course Tracker</h1>
+            <p>Student Dashboard</p>
+        </header> -->
+
+        <main class="dashboard-main">
+            <div class="welcome-section">
+                <h2>Welcome back, Student!</h2>
+                <p>Here's an overview of your enrolled courses for this semester.</p>
+            </div>
+
+            <div class="stats-cards">
+                <div class="stat-card">
+                    <i class="fa-solid fa-book"></i>
+                    <div>
+                        <strong>6</strong>
+                        <p>Enrolled Courses</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <div>
+                        <strong>18</strong>
+                        <p>Total Credits</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <div>
+                        <strong>3.75</strong>
+                        <p>Current GPA</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <div>
+                        <strong>12</strong>
+                        <p>Weeks Remaining</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-courses-section">
+                <h3>My Courses</h3>
+                <p>Manage and access your enrolled courses</p>
+                <div class="course-search-bar">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="courseSearch" placeholder="Search courses, instructors, or course codes...">
+                    <button class="schedule-btn"><i class="fa-solid fa-calendar-alt"></i> Schedule</button>
+                </div>
+            </div>
+
+            <div class="course-list" id="courseList">
+                </div>
+        </main>
+    </div>
+    
+    <script src="dashboard.js"></script>
+</body>
+</html>
